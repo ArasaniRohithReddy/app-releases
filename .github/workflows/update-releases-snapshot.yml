@@ -58,6 +58,7 @@ jobs:
           declare -A PRODUCTS=(
             ["threat-model-reviewer-v"]="docs/threat-model-reviewer/releases/releases.json"
             ["shot2code-v"]="docs/shot2code/releases/releases.json"
+            ["gurudrona-v"]="docs/gurudrona/releases/releases.json"
           )
 
           # Slurp preserves page boundaries so the generator can reject malformed input.

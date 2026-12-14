@@ -16,6 +16,7 @@ body:
       options:
         - Threat Model Reviewer
         - shot2code
+- GuruDrona
         - Other / a new app idea
     validations:
       required: true

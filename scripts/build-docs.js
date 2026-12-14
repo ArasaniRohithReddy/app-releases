@@ -20,6 +20,10 @@ const PRODUCT_DOCS = {
   'products/shot2code/': {
     id: 'shot2code',
     name: 'shot2code'
+  },
+  'products/gurudrona/': {
+    id: 'gurudrona',
+    name: 'GuruDrona'
   }
 };
 
@@ -79,12 +83,12 @@ function validateManifest(catalog) {
   const sources = new Set(), routes = new Set();
   const shared = new Set(['SECURITY.md', 'SUPPORT.md', 'LICENSE', 'CODE_OF_CONDUCT.md']);
   for (const entry of catalog.documents) {
-    if (!(shared.has(entry.source) || /^products\/(?:threat-model-reviewer|shot2code)\/(?:[A-Z-]+\.md|LICENSE)$/.test(entry.source)))
+    if (!(shared.has(entry.source) || /^products\/(?:threat-model-reviewer|shot2code|gurudrona)\/(?:[A-Z-]+\.md|LICENSE)$/.test(entry.source)))
       throw new Error(`Source outside the approved public roots: ${entry.source}`);
-    if (!/^\/(?:(?:threat-model-reviewer|shot2code)\/docs|help)\/(?:[a-z0-9-]+\/)*$/.test(entry.route))
+    if (!/^\/(?:(?:threat-model-reviewer|shot2code|gurudrona)\/docs|help)\/(?:[a-z0-9-]+\/)*$/.test(entry.route))
       throw new Error(`Invalid documentation route: ${entry.route}`);
     if (sources.has(entry.source) || routes.has(entry.route)) throw new Error('Duplicate documentation source or route.');
-    if (entry.history && !/^products\/(?:threat-model-reviewer|shot2code)\/CHANGELOG\.md$/.test(entry.source))
+    if (entry.history && !/^products\/(?:threat-model-reviewer|shot2code|gurudrona)\/CHANGELOG\.md$/.test(entry.source))
       throw new Error('Only a public product changelog may contain labelled unreleased history.');
     sources.add(entry.source); routes.add(entry.route);
   }

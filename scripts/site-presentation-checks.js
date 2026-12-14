@@ -5,7 +5,7 @@ const path = require('node:path');
 // visual review, not a sample inferred from framework breakpoints.
 const PRESENTATION_WIDTHS = [320, 352, 390, 768, 1024, 1366, 1440, 1920];
 
-module.exports = async function presentationChecks({ browser, base, check, mockReleases, visit }) {
+module.exports = async function presentationChecks({ browser, base, products, check, mockReleases, visit }) {
   console.log('Checking screenshot presentation and portal-card alignment');
 
   async function openContext(theme) {
@@ -86,7 +86,7 @@ module.exports = async function presentationChecks({ browser, base, check, mockR
           }, width);
 
           const label = `portal/${theme}@${width}, ${textPercent}% text`;
-          check(result.cards.length === 2, `${label}: expected two live product cards`);
+          check(result.cards.length === products.length, `${label}: expected ${products.length} live product cards`);
           check(result.pageOverflow <= 0 && result.gridContained, `${label}: cards overflow the viewport`);
           check(result.cards.every(card => card.topDisplay === 'grid'),
             `${label}: icon/title/status header is not using the stable grid`);

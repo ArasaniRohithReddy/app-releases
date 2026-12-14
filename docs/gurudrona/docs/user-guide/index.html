@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<!-- Generated from products/gurudrona/USER-GUIDE.md (normalized SHA-256 b91b117efc4709883f344e75ced23517251d4967323533828d0d495f3e613701). Edit the public source and run npm run build:docs. -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#FBFBFD" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)" />
+  <title>GuruDrona user guide — GuruDrona documentation</title>
+  <meta name="description" content="Install GuruDrona (INSTALL.md) and complete the provider setup in Settings → Providers — an API key, a subscription connection, a local endpoint, or an installed agent CLI." />
+  <link rel="canonical" href="https://arasanirohithreddy.github.io/app-releases/gurudrona/docs/user-guide/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="GuruDrona user guide — App Releases" />
+  <meta property="og:description" content="Install GuruDrona (INSTALL.md) and complete the provider setup in Settings → Providers — an API key, a subscription connection, a local endpoint, or an installed agent CLI." />
+  <meta property="og:url" content="https://arasanirohithreddy.github.io/app-releases/gurudrona/docs/user-guide/" />
+  <meta property="og:image" content="https://arasanirohithreddy.github.io/app-releases/img/social-card.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="../../../img/favicon.svg" type="image/svg+xml" />
+  <script>(function(){try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <link rel="stylesheet" href="../../../docs.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"GuruDrona user guide","description":"Install GuruDrona (INSTALL.md) and complete the provider setup in Settings → Providers — an API key, a subscription connection, a local endpoint, or an installed agent CLI.","url":"https://arasanirohithreddy.github.io/app-releases/gurudrona/docs/user-guide/","isPartOf":{"@type":"WebSite","name":"App Releases","url":"https://arasanirohithreddy.github.io/app-releases/"}}</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site">
+    <div class="wrap doc-topbar">
+      <a class="brand" href="../../../gurudrona/" aria-label="GuruDrona — product overview">
+        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="var(--accent)"/><path d="M16 4l9 3v7c0 6-3.9 10.4-9 12-5.1-1.6-9-6-9-12V7l9-3z" fill="none" stroke="var(--on-accent)" stroke-width="2" stroke-linejoin="round"/><path d="M11.5 16.2l3.1 3.1 6-6.4" fill="none" stroke="var(--on-accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>GuruDrona</span>
+      </a>
+      <nav class="top-links" aria-label="Primary">
+        <a href="../../../">All apps</a>
+        <a href="../../../gurudrona/docs/">Guides</a>
+        <a href="../../../gurudrona/releases/">Releases</a>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch theme" hidden>
+          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+  <div class="wrap doc-layout">
+    <aside class="doc-sidebar">
+      <details id="guide-navigation" class="guide-navigation" open>
+        <summary>Browse guides</summary>
+        <nav aria-label="Documentation"><div><p class="nav-group">Product guides</p><ul><li><a href="../">Overview</a></li><li><a href="../install/">Install</a></li><li><a href="./" aria-current="page">User guide</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../data-handling/">Data handling &amp; privacy</a></li><li><a href="../security/">Product security</a></li><li><a href="../architecture/">Architecture</a></li><li><a href="../third-party-notices/">Third-party notices</a></li><li><a href="../releasing/">Release process</a></li><li><a href="../contributing/">Contributing</a></li><li><a href="../changelog/">Changelog</a></li><li><a href="../license/">Product license</a></li></ul></div>
+<div><p class="nav-group">Help &amp; policy</p><ul><li><a href="../../../help/">Support</a></li><li><a href="../../../help/security/">Security policy</a></li><li><a href="../../../help/license/">License</a></li><li><a href="../../../help/conduct/">Code of conduct</a></li></ul></div></nav>
+      </details>
+    </aside>
+    <main id="main" class="doc-main" tabindex="-1">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="../../../gurudrona/">Product overview</a>
+        <span aria-hidden="true">/</span>
+        <a href="../../../gurudrona/docs/">Documentation</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">User guide</span>
+      </nav>
+      <article>
+        <header class="doc-heading" id="doc-top" tabindex="-1">
+          <h1 id="gurudrona-user-guide" tabindex="-1">GuruDrona user guide</h1>
+          <p class="source-note">Public repository documentation · <a class="view-source" href="https://github.com/ArasaniRohithReddy/app-releases/blob/main/products/gurudrona/USER-GUIDE.md">View source on GitHub</a></p>
+
+        </header>
+        <details class="doc-toc" id="doc-toc"><summary>On this page</summary><nav aria-label="On this page"><ul><li><a href="#first-run">First run</a></li><li><a href="#the-learning-loop">The learning loop</a></li><li><a href="#knowledge-graph">Knowledge graph</a></li><li><a href="#providers-and-costs">Providers and costs</a></li><li><a href="#gurudrona-additions">GuruDrona additions</a></li><li><a href="#plugins-generally">Plugins generally</a></li></ul></nav></details>
+        <div class="doc-content"><h2 id="first-run" tabindex="-1">First run</h2>
+<ol>
+<li>Install GuruDrona (INSTALL.md) and complete the provider setup in
+<strong>Settings → Providers</strong> — an API key, a subscription connection, a local
+endpoint, or an installed agent CLI.</li>
+<li>Start a session and state the goal in plain words: <em>&quot;I want to understand
+X well enough to do Y.&quot;</em> Attach files (PDFs, slides, photos) with the
+paperclip if the material matters.</li>
+<li>Enable the GuruDrona plugins you want under <strong>Settings → Core plugins</strong>
+(all start disabled):
+<ul>
+<li><strong>GuruDrona · OpenCode bridge</strong> — local OpenCode tools for the agents.</li>
+<li><strong>GuruDrona · Floci labs</strong> — hands-on cloud labs (needs a Floci
+emulator; see INSTALL.md).</li>
+<li><strong>GuruDrona · Online coding</strong> — run snippets in an online sandbox.</li>
+</ul>
+</li>
+</ol>
+<h2 id="the-learning-loop" tabindex="-1">The learning loop</h2>
+<p>Every teaching session follows the same four stages:</p>
+<ol>
+<li><strong>Measure.</strong> The prober finds where your understanding ends on each
+prerequisite, using your answers, confidence and thinking.</li>
+<li><strong>Plan.</strong> A dependency map from that starting point to your goal. You can
+see the plan; it adapts when your understanding turns out different.</li>
+<li><strong>Teach.</strong> Each step builds on something you already understand. You
+predict, get an explanation, and check your understanding; confusions are
+repaired before anything is built on them.</li>
+<li><strong>Practice.</strong> Separate sessions pose varied problems that require the
+right knowledge without naming it first, with hints adapted to your
+reasoning.</li>
+</ol>
+<p><strong>Think out loud.</strong> The thinking fields are the point: explain your
+reasoning, uncertainties and reactions in your own words (typing or
+dictation). That is how the agent builds a detailed picture instead of a
+right/wrong tally.</p>
+<h2 id="knowledge-graph" tabindex="-1">Knowledge graph</h2>
+<p>What you learn accumulates as propositions and reasoning chains — individual
+claims and the premises that lead to them — viewable as a graph with links
+back to source sessions. Future teaching and practice sessions read the
+graph instead of starting from scratch. Notes can be imported. The graph
+stores ideas and connections, not ability ratings.</p>
+<h2 id="providers-and-costs" tabindex="-1">Providers and costs</h2>
+<ul>
+<li>Bring your own keys/models: No GuruDrona subscription or markup. A live
+cost meter estimates known API costs; subscription/CLI/custom-endpoint
+use is billed by that provider.</li>
+<li>Web research can use Tavily/Brave/Exa/Firecrawl/Ollama keys configured in
+Settings → Providers → Search; dictation has cloud, custom-server and
+on-device options. See the upstream-derived guides in the GuruDrona
+repository (<code>docs/getting-started.md</code>) for the long form.</li>
+</ul>
+<h2 id="gurudrona-additions" tabindex="-1">GuruDrona additions</h2>
+<h3 id="opencode-bridge" tabindex="-1">OpenCode bridge</h3>
+<p>With a local <a href="https://opencode.ai" rel="noopener noreferrer">OpenCode</a> installed, the teaching agents
+gain: web search and fetch, workspace file read/write (credential files
+always refused), an opt-in command runner (off by default), and
+<em>ask-OpenCode</em> delegated to your own OpenCode CLI or server. Open the
+<strong>GuruDrona · OpenCode</strong> sidebar view for live status and to ask directly.
+Setup details: the GuruDrona repository's <code>docs/gurudrona.md</code>.</p>
+<h3 id="floci-cloud-labs" tabindex="-1">Floci cloud labs</h3>
+<p><strong>GuruDrona · Floci labs</strong> contains nine guided labs — AWS S3, SQS and
+DynamoDB; Azure Blob, Queue and Resource Groups; GCP Storage, Pub/Sub and
+Secret Manager — each step with commands and an explanation. <strong>Check step</strong>
+verifies your work against the local emulator (endpoint probe or the real
+<code>aws</code>/<code>az</code>/<code>gcloud</code> CLI) instead of trusting it; verified steps are marked
+<code>checked ✓</code>, self-attested ones <code>practised (manual)</code>. Without an emulator,
+predict prompts keep the lesson going honestly. Emulators run through
+Docker/Podman Compose, the AWS native binary, or any endpoint you configure
+in the plugin settings — never a real cloud account, never a bill. Always
+finish a lab's cleanup step.</p>
+<h3 id="online-coding" tabindex="-1">Online coding</h3>
+<p><strong>GuruDrona · Online coding</strong> runs snippets in the OnlineCompiler.io
+sandbox (46 languages) from an editor view, and the agents can run snippets
+for you with <code>gurudrona_run_code_online</code>. Guest mode needs no setup
+(20 runs/hour); paste your own free API key into the plugin's
+<code>credentials.json</code> data file for 100,000 runs/month. The sandbox has no
+network and cannot reach your machine — code that must touch localhost
+(Floci SDK work) or your files belongs in the local coding-questions
+plugin and the lab checkers instead. Never paste secrets into code or input
+sent online.</p>
+<h2 id="plugins-generally" tabindex="-1">Plugins generally</h2>
+<p>Core plugins (flashcards, coding questions, drawing pad, rich code blocks
+and the three GuruDrona plugins) are listed in Settings → Core plugins and
+start disabled. Community plugins can be installed from the catalog or from
+a local folder; plugins are trusted local code — only enable ones you trust.</p>
+</div>
+      </article>
+      <nav class="doc-bottom" aria-label="Document navigation">
+        <a href="../../../gurudrona/docs/">All guides</a>
+        <a href="../../../gurudrona/">Back to product</a>
+        <a href="#doc-top">Back to top</a>
+      </nav>
+    </main>
+  </div>
+  <footer class="site">
+    <div class="wrap foot-grid">
+      <span>App Releases · Public documentation</span>
+      <nav aria-label="Footer">
+        <a href="../../../releases/">All releases</a>
+        <a href="../../../help/">Support</a>
+        <a href="../../../help/security/">Security</a>
+        <a href="../../../help/license/">License</a>
+        <a href="../../../help/conduct/">Code of conduct</a>
+        <a href="https://github.com/ArasaniRohithReddy/app-releases/issues/new/choose">Report an issue</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="../../../theme.js"></script>
+  <script src="../../../docs.js"></script>
+</body>
+</html>

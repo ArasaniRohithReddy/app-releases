@@ -6,6 +6,10 @@
 - The shot2code guides under `products/shot2code/` are authored here, not mirrored. Keep them
   accurate against the public source repository (`ArasaniRohithReddy/shot2code`) and the
   published release; do not promise behavior the shipped build does not have.
+- The GuruDrona guides under `products/gurudrona/` are likewise authored here against the
+  public source repository (`ArasaniRohithReddy/GuruDrona`, a fork of LearnHarness by
+  Amos Blomqvist) and its published edition releases; keep the edition/app version
+  distinction (packaged app version stays upstream-aligned) intact in copy.
 - Each product owns its own pages, release snapshot and tag prefix (`‹app›-v‹x.y.z›`). Never
   resolve a download from `/releases/latest`: it is repository-wide and returns whichever
   application shipped most recently.
@@ -14,7 +18,8 @@
   version, download link or structured-data claim behind.
 - Update this hub's portal README and Pages when behavior changes, not just release notes.
 - Keep MSI recommended for Threat Model Reviewer desktop installation, and the per-user NSIS
-  `.exe` recommended for shot2code (it is the only self-updating format). Document CLI and skill
+  `.exe` recommended for shot2code (it is the only self-updating format). GuruDrona likewise
+  recommends its per-user NSIS `.exe` on Windows; Linux ships AppImage/deb. Document CLI and skill
   bundles separately; the skill requires the CLI.
 - Do not advertise source-only work as released. Keep release snapshots generated
   by their workflow and historical notes intact.

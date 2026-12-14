@@ -10,7 +10,9 @@
     Object.freeze({ id: "threat-model-reviewer", name: "Threat Model Reviewer", prefix: PREFIX,
       chip: "tmr-version", path: "threat-model-reviewer/", snapshot: "threat-model-reviewer/releases/releases.json" }),
     Object.freeze({ id: "shot2code", name: "shot2code", prefix: "shot2code-v",
-      chip: "shot2code-version", path: "shot2code/", snapshot: "shot2code/releases/releases.json" })
+      chip: "shot2code-version", path: "shot2code/", snapshot: "shot2code/releases/releases.json" }),
+    Object.freeze({ id: "gurudrona", name: "GuruDrona", prefix: "gurudrona-v",
+      chip: "gurudrona-version", path: "gurudrona/", snapshot: "gurudrona/releases/releases.json" })
   ]);
   const TAG_SUFFIX = "\\d+\\.\\d+\\.\\d+(?:-[0-9A-Za-z.-]+)?(?:\\+[0-9A-Za-z.-]+)?$";
   const TAG = new RegExp("^" + PREFIX + TAG_SUFFIX);

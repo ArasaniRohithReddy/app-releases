@@ -46,6 +46,20 @@ const products = [
     // The product page resolves downloads live; its release list keeps the committed snapshot.
     snapshotBacked: false,
     fallback: 'https://github.com/ArasaniRohithReddy/app-releases/releases?q=shot2code&expanded=true'
+  },
+  {
+    name: 'gurudrona',
+    url: '/gurudrona/',
+    prefix: 'gurudrona-v',
+    versionChip: 'gurudrona-version',
+    sections: ['what', 'how', 'features', 'labs', 'whats-new', 'download', 'privacy', 'docs'],
+    screenshots: 0,
+    steps: 4,
+    kinds: ['setup', 'checksums'],
+    recommended: asset => /-x64-setup\.exe$/.test(asset.name),
+    // The product page resolves downloads live; its release list keeps the committed snapshot.
+    snapshotBacked: false,
+    fallback: 'https://github.com/ArasaniRohithReddy/app-releases/releases?q=gurudrona&expanded=true'
   }
 ];
 
@@ -754,7 +768,7 @@ async function main() {
     await releaseHubChecks({ browser, base, root, products, allReleases, check, mockReleases, visit });
     await preservationChecks(browser, base);
     await accessibilityChecks({ browser, base, snapshot, check, mockReleases, visit });
-    await presentationChecks({ browser, base, check, mockReleases, visit });
+    await presentationChecks({ browser, base, products, check, mockReleases, visit });
 
     {
       const context = await browser.newContext({ viewport: { width: 1366, height: 768 } });

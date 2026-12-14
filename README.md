@@ -16,7 +16,9 @@ Releases · Documentation · Issue tracking
 ---
 
 Some applications are developed in private repositories and some in public ones — shot2code's
-source is public at [ArasaniRohithReddy/shot2code](https://github.com/ArasaniRohithReddy/shot2code).
+source is public at [ArasaniRohithReddy/shot2code](https://github.com/ArasaniRohithReddy/shot2code),
+and GuruDrona's source is public at
+[ArasaniRohithReddy/GuruDrona](https://github.com/ArasaniRohithReddy/GuruDrona).
 This hub brings together published builds, **documentation** and **issue reporting**.
 Each product's page identifies its source repository and update feed where applicable.
 
@@ -76,6 +78,30 @@ SHA-256 checksums.
 | **Source** | [ArasaniRohithReddy/shot2code](https://github.com/ArasaniRohithReddy/shot2code) — the canonical `vX.Y.Z` history and the updater feed |
 | **Platform** | Windows 10/11 x64 · self-contained (backend and headless Chromium bundled) |
 
+### 🪔 GuruDrona
+
+Learn anything hard, step by step: an AI agent harness that measures what you
+already know, plans the prerequisites to your goal, teaches one reasoning
+step at a time and remembers everything in a persistent knowledge graph.
+GuruDrona adds free, verified **Floci cloud labs** (AWS/Azure/GCP locally —
+no cloud account or bill), an **OpenCode bridge** for your local OpenCode,
+and **online coding** in 46 languages. Bring your own model connection;
+there is no GuruDrona subscription.
+
+GuruDrona is maintained by Arasani Rohith Reddy and is a fork of
+[LearnHarness](https://github.com/amosblomqvist/learnharness) by Amos
+Blomqvist (AGPL-3.0); see [third-party notices](products/gurudrona/THIRD-PARTY-NOTICES.md).
+
+| Resource | Link |
+| --- | --- |
+| **Website** | [Product page](https://arasanirohithreddy.github.io/app-releases/gurudrona/) |
+| **Download** | [Releases](https://arasanirohithreddy.github.io/app-releases/gurudrona/releases/) — every mirrored version, its notes and the files it actually carries |
+| **Documentation** | [Overview](products/gurudrona/) · [Install](products/gurudrona/INSTALL.md) · [User guide](products/gurudrona/USER-GUIDE.md) · [FAQ](products/gurudrona/FAQ.md) · [Changelog](products/gurudrona/CHANGELOG.md) |
+| **For reviewers** | [Data handling & privacy](products/gurudrona/DATA-HANDLING.md) · [Security](products/gurudrona/SECURITY.md) · [Architecture](products/gurudrona/ARCHITECTURE.md) · [Product license](products/gurudrona/LICENSE) · [Third-party notices](products/gurudrona/THIRD-PARTY-NOTICES.md) |
+| **Contributing** | [Where issues, docs fixes and code changes go](products/gurudrona/CONTRIBUTING.md) |
+| **Source** | [ArasaniRohithReddy/GuruDrona](https://github.com/ArasaniRohithReddy/GuruDrona) — the canonical edition history and the updater feed |
+| **Platform** | Windows 10/11 x64 · Linux x64 · macOS from source (signed builds pending) |
+
 Browse [all app releases on the website](https://arasanirohithreddy.github.io/app-releases/releases/)
 or subscribe to the [release feed](https://github.com/ArasaniRohithReddy/app-releases/releases.atom).
 Additional apps will appear in the directory when available, with their own guides and releases.
@@ -83,7 +109,7 @@ Additional apps will appear in the directory when available, with their own guid
 Threat Model Reviewer's guides, along with [support](https://arasanirohithreddy.github.io/app-releases/help/),
 [security](https://arasanirohithreddy.github.io/app-releases/help/security/) and
 [license](https://arasanirohithreddy.github.io/app-releases/help/license/), are readable on the
-site without GitHub's API; shot2code's guides are published as Markdown in this repository. Either
+site without GitHub's API; shot2code's and GuruDrona's guides are published as Markdown in this repository. Either
 way, this repository's public Markdown is the canonical source; site HTML is generated
 deterministically, with a secondary **View source on GitHub** link.
 Contributor workflow: [build and drift checks](scripts/README.md#native-documentation).
@@ -91,7 +117,7 @@ Contributor workflow: [build and drift checks](scripts/README.md#native-document
 ## Download
 
 Release tags are product-prefixed — `‹app›-v‹x.y.z›`, for example
-`threat-model-reviewer-vX.Y.Z` and `shot2code-vX.Y.Z` — and each product's releases page
+`threat-model-reviewer-vX.Y.Z`, `shot2code-vX.Y.Z` and `gurudrona-vX.Y.Z` — and each product's releases page
 lists only its own builds.
 
 **Threat Model Reviewer:** choose **MSI (recommended)** for the desktop app, or the portable
@@ -105,10 +131,17 @@ self-updating format — or the **MSI** for per-machine managed deployment, or t
 formats, and each release card lists only the files that release actually carries. See the
 [install guide](products/shot2code/INSTALL.md).
 
+**GuruDrona:** choose the per-user **`.exe` installer (recommended)** on Windows — it is the
+self-updating format — or the Linux **AppImage**/**`.deb`**. Release tags here are edition
+versions (`gurudrona-v0.1.0`) while installer files carry the upstream-aligned app version
+(`GuruDrona-0.8.0-…`); `SHA256SUMS.txt` is attached for verification. See the
+[install guide](products/gurudrona/INSTALL.md).
+
 Browse every version — with its release notes, file sizes and direct downloads — on each product's
 releases page:
 **[Threat Model Reviewer](https://arasanirohithreddy.github.io/app-releases/threat-model-reviewer/releases/)** ·
-**[shot2code](https://arasanirohithreddy.github.io/app-releases/shot2code/releases/)**.
+**[shot2code](https://arasanirohithreddy.github.io/app-releases/shot2code/releases/)** ·
+**[GuruDrona](https://arasanirohithreddy.github.io/app-releases/gurudrona/releases/)**.
 The native **[all-app release index](https://arasanirohithreddy.github.io/app-releases/releases/)**
 groups the existing histories by app, shows publication dates and stable/pre-release labels,
 and filters without leaving the site. Version links open the selected release's native detail
@@ -149,6 +182,16 @@ Get-FileHash .\shot2code-X.Y.Z-x64.exe -Algorithm SHA256
 
 SmartScreen will warn on first run; that warning is expected and is not evidence that the download
 is good or bad. See [shot2code security](products/shot2code/SECURITY.md).
+
+**GuruDrona** — likewise **not code-signed** yet, so compare the hash against `SHA256SUMS.txt`
+attached to the same release:
+
+```powershell
+Get-FileHash .\GuruDrona-0.8.0-x64-setup.exe -Algorithm SHA256
+```
+
+SmartScreen will warn on first run; verify the hash first, then choose **More info → Run anyway**.
+See [GuruDrona security](products/gurudrona/SECURITY.md).
 
 ## Deploying in an organization
 

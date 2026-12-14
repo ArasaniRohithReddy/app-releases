@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<!-- Generated from products/gurudrona/ARCHITECTURE.md (normalized SHA-256 ae0273010be077a4e17d1b6b0e551a8d50f012c2841e4b7a2493d6931adca6e8). Edit the public source and run npm run build:docs. -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#FBFBFD" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)" />
+  <title>GuruDrona architecture — GuruDrona documentation</title>
+  <meta name="description" content="GuruDrona is a fork of LearnHarness (by Amos Blomqvist); this page describes the pieces and where GuruDrona&#39;s additions sit. The authoritative deep docs live in the source reposito" />
+  <link rel="canonical" href="https://arasanirohithreddy.github.io/app-releases/gurudrona/docs/architecture/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="GuruDrona architecture — App Releases" />
+  <meta property="og:description" content="GuruDrona is a fork of LearnHarness (by Amos Blomqvist); this page describes the pieces and where GuruDrona&#39;s additions sit. The authoritative deep docs live in the source reposito" />
+  <meta property="og:url" content="https://arasanirohithreddy.github.io/app-releases/gurudrona/docs/architecture/" />
+  <meta property="og:image" content="https://arasanirohithreddy.github.io/app-releases/img/social-card.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="../../../img/favicon.svg" type="image/svg+xml" />
+  <script>(function(){try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <link rel="stylesheet" href="../../../docs.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"GuruDrona architecture","description":"GuruDrona is a fork of LearnHarness (by Amos Blomqvist); this page describes the pieces and where GuruDrona's additions sit. The authoritative deep docs live in the source reposito","url":"https://arasanirohithreddy.github.io/app-releases/gurudrona/docs/architecture/","isPartOf":{"@type":"WebSite","name":"App Releases","url":"https://arasanirohithreddy.github.io/app-releases/"}}</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site">
+    <div class="wrap doc-topbar">
+      <a class="brand" href="../../../gurudrona/" aria-label="GuruDrona — product overview">
+        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="var(--accent)"/><path d="M16 4l9 3v7c0 6-3.9 10.4-9 12-5.1-1.6-9-6-9-12V7l9-3z" fill="none" stroke="var(--on-accent)" stroke-width="2" stroke-linejoin="round"/><path d="M11.5 16.2l3.1 3.1 6-6.4" fill="none" stroke="var(--on-accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>GuruDrona</span>
+      </a>
+      <nav class="top-links" aria-label="Primary">
+        <a href="../../../">All apps</a>
+        <a href="../../../gurudrona/docs/">Guides</a>
+        <a href="../../../gurudrona/releases/">Releases</a>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch theme" hidden>
+          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+  <div class="wrap doc-layout">
+    <aside class="doc-sidebar">
+      <details id="guide-navigation" class="guide-navigation" open>
+        <summary>Browse guides</summary>
+        <nav aria-label="Documentation"><div><p class="nav-group">Product guides</p><ul><li><a href="../">Overview</a></li><li><a href="../install/">Install</a></li><li><a href="../user-guide/">User guide</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../data-handling/">Data handling &amp; privacy</a></li><li><a href="../security/">Product security</a></li><li><a href="./" aria-current="page">Architecture</a></li><li><a href="../third-party-notices/">Third-party notices</a></li><li><a href="../releasing/">Release process</a></li><li><a href="../contributing/">Contributing</a></li><li><a href="../changelog/">Changelog</a></li><li><a href="../license/">Product license</a></li></ul></div>
+<div><p class="nav-group">Help &amp; policy</p><ul><li><a href="../../../help/">Support</a></li><li><a href="../../../help/security/">Security policy</a></li><li><a href="../../../help/license/">License</a></li><li><a href="../../../help/conduct/">Code of conduct</a></li></ul></div></nav>
+      </details>
+    </aside>
+    <main id="main" class="doc-main" tabindex="-1">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="../../../gurudrona/">Product overview</a>
+        <span aria-hidden="true">/</span>
+        <a href="../../../gurudrona/docs/">Documentation</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Architecture</span>
+      </nav>
+      <article>
+        <header class="doc-heading" id="doc-top" tabindex="-1">
+          <h1 id="gurudrona-architecture" tabindex="-1">GuruDrona architecture</h1>
+          <p class="source-note">Public repository documentation · <a class="view-source" href="https://github.com/ArasaniRohithReddy/app-releases/blob/main/products/gurudrona/ARCHITECTURE.md">View source on GitHub</a></p>
+
+        </header>
+        <details class="doc-toc" id="doc-toc"><summary>On this page</summary><nav aria-label="On this page"><ul><li><a href="#the-pieces">The pieces</a></li><li><a href="#plugin-system">Plugin system</a></li><li><a href="#trust-boundaries">Trust boundaries</a></li><li><a href="#packaging-and-updates">Packaging and updates</a></li><li><a href="#upstream-relationship">Upstream relationship</a></li></ul></nav></details>
+        <div class="doc-content"><p>GuruDrona is a fork of LearnHarness (by Amos Blomqvist); this page describes
+the pieces and where GuruDrona's additions sit. The authoritative deep docs
+live in the source repository (<code>docs/architecture.md</code>, <code>docs/plugin-architecture.md</code>).</p>
+<h2 id="the-pieces" tabindex="-1">The pieces</h2>
+<ul>
+<li><strong>Desktop shell (Electron)</strong> — window, tray-less lifecycle, single-instance
+lock, updater. Sets the app name (<code>GuruDrona</code>), which also names the
+per-user data directory.</li>
+<li><strong>Standalone server (Next.js)</strong> — the whole app server is packaged as a
+standalone Node bundle and spawned by the shell on a loopback port with a
+per-user data directory (<code>LH_DATA_DIR</code>). The same server runs the web app
+in development (<code>npm run dev</code>).</li>
+<li><strong>Agents</strong> — prober, teacher and practice agents built on the Pi agent
+core, with system prompts that are visible/editable files in the repo.
+Huge tool surface: research, files/PDFs, dictation, visuals, interactive
+demos — plus plugin-contributed tools.</li>
+<li><strong>Knowledge graph</strong> — propositions and reasoning chains extracted from
+teaching sessions, stored as plain files under the data directory and
+re-read by later sessions.</li>
+<li><strong>Providers</strong> — bring-your-own-key model connections (30+ providers),
+subscription connections, custom OpenAI-compatible endpoints and
+external-CLI providers. No GuruDrona account exists.</li>
+</ul>
+<h2 id="plugin-system" tabindex="-1">Plugin system</h2>
+<p>Plugins are trusted local packages (frontend + optional Node backend)
+loaded by the host with a versioned API (<code>gurudrona-plugin-api</code> types).
+Core plugins ship in the app (<code>flashcards</code>, <code>coding-questions</code>,
+<code>drawing-pad</code>, <code>rich-code-blocks</code>) plus GuruDrona's three:</p>
+<ul>
+<li><code>gurudrona-opencode</code> — backend registers instructions + tools
+(web search/fetch, workspace file tools, opt-in argv command runner,
+ask-OpenCode). OpenCode is reached through your installed CLI
+(<code>opencode run --format json</code>, the default) or a local <code>opencode serve</code>.</li>
+<li><code>gurudrona-floci-labs</code> — a labs view plus checker tools. Lab definitions
+are data (commands + allow-listed argv checks); backends probe Floci
+endpoints (<code>/_floci/health</code>) and run <code>aws</code>/<code>az</code>/<code>gcloud</code> against them.
+Floci itself is external (Docker images / AWS native binary / any
+endpoint), never vendored.</li>
+<li><code>gurudrona-coding</code> — a runner view plus tools calling the
+OnlineCompiler.io REST API (guest endpoint by default; your API key from
+the plugin's <code>credentials.json</code> when configured).</li>
+</ul>
+<h2 id="trust-boundaries" tabindex="-1">Trust boundaries</h2>
+<ul>
+<li>Plugin backends run in-process with your OS-user permissions — that is
+the documented plugin trust model upstream; enable only trusted plugins.</li>
+<li>File tools refuse credential files; the workspace-root setting confines
+file/command tools when set. The command runner is off by default.</li>
+<li>Lab checkers run only the lab definitions' argv (no shell), but they do
+run your cloud CLIs — endpoints are loopback/operator-configured by
+design; see DATA-HANDLING.md.</li>
+<li>Online coding executes remotely in a third-party sandbox with no
+network; it is a deliberate trust boundary for pure-code practice only.</li>
+</ul>
+<h2 id="packaging-and-updates" tabindex="-1">Packaging and updates</h2>
+<p>Electron-builder packages the shell + standalone server per platform.
+Artifacts are named <code>GuruDrona-&lt;appVersion&gt;-…</code>; update feeds
+(<code>latest.yml</code>, <code>latest-linux.yml</code>) are published with each release in the
+GuruDrona repository and mirrored in this hub. GuruDrona <em>edition</em> tags
+(<code>v0.1.x</code>) version the fork while the app version tracks upstream
+(<code>0.8.0</code>) for plugin compatibility — see RELEASING.md.</p>
+<h2 id="upstream-relationship" tabindex="-1">Upstream relationship</h2>
+<p>The fork diff against upstream is kept deliberately small and isolated
+(branding surface, three plugins, Floci compose/scripts, sync tooling,
+release machinery) so the weekly upstream sync merges cleanly. Internal
+protocol/storage identifiers that upstream data depends on (<code>LH_*</code> keys,
+tool namespace) are retained; everything user-visible is GuruDrona.</p>
+</div>
+      </article>
+      <nav class="doc-bottom" aria-label="Document navigation">
+        <a href="../../../gurudrona/docs/">All guides</a>
+        <a href="../../../gurudrona/">Back to product</a>
+        <a href="#doc-top">Back to top</a>
+      </nav>
+    </main>
+  </div>
+  <footer class="site">
+    <div class="wrap foot-grid">
+      <span>App Releases · Public documentation</span>
+      <nav aria-label="Footer">
+        <a href="../../../releases/">All releases</a>
+        <a href="../../../help/">Support</a>
+        <a href="../../../help/security/">Security</a>
+        <a href="../../../help/license/">License</a>
+        <a href="../../../help/conduct/">Code of conduct</a>
+        <a href="https://github.com/ArasaniRohithReddy/app-releases/issues/new/choose">Report an issue</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="../../../theme.js"></script>
+  <script src="../../../docs.js"></script>
+</body>
+</html>

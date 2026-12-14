@@ -10,6 +10,7 @@ requirements differ by product and release.
 | --- | --- | --- | --- |
 | Threat Model Reviewer | [Install guide](products/threat-model-reviewer/INSTALL.md) · [Enterprise deployment](products/threat-model-reviewer/ENTERPRISE-DEPLOYMENT.md) | [User guide](products/threat-model-reviewer/USER-GUIDE.md) · [FAQ](products/threat-model-reviewer/FAQ.md) | [Data handling](products/threat-model-reviewer/DATA-HANDLING.md) · [Product security](products/threat-model-reviewer/SECURITY.md) |
 | shot2code | [Downloads and installation guidance](https://arasanirohithreddy.github.io/app-releases/shot2code/#download) | [Product guides and troubleshooting](https://arasanirohithreddy.github.io/app-releases/shot2code/#docs) | [Privacy overview and policy links](https://arasanirohithreddy.github.io/app-releases/shot2code/#privacy) |
+| gurudrona | [Downloads and installation guidance](https://arasanirohithreddy.github.io/app-releases/gurudrona/#download) | [Product guides and troubleshooting](https://arasanirohithreddy.github.io/app-releases/gurudrona/#docs) | [Privacy overview and policy links](https://arasanirohithreddy.github.io/app-releases/gurudrona/#privacy) |
 
 For another application, start at the [app directory](https://arasanirohithreddy.github.io/app-releases/#apps).
 Do not apply one app's installer, runtime, signing or update instructions to another.
@@ -43,7 +44,7 @@ Including these makes a fix dramatically faster:
 
 Useful app-specific detail: for Threat Model Reviewer, include the input format, check/finding ID
 and whether the issue affects deterministic review or optional AI. For shot2code, include the
-input type, selected provider/model and output stack. These details do not require real source material.
+input type, selected provider/model and output stack. For GuruDrona, include the app/OS version, the provider connection in use, and whether the issue is in a teaching session, a Floci lab, online coding, or the OpenCode bridge. These details do not require real source material.
 
 ## Severity and response
 
@@ -88,4 +89,6 @@ Detailed bug reports and feature requests are welcome — please
 source and contribution policy vary by app. Threat Model Reviewer accepts reports through this hub;
 shot2code has a [public source repository](https://github.com/ArasaniRohithReddy/shot2code) and
 [product contribution guidance](https://arasanirohithreddy.github.io/app-releases/shot2code/#docs).
+GuruDrona likewise has a [public source repository](https://github.com/ArasaniRohithReddy/GuruDrona) and
+[product guidance](https://arasanirohithreddy.github.io/app-releases/gurudrona/#docs).
 Check the selected product's instructions before submitting code changes.

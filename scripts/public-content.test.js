@@ -37,6 +37,19 @@ const products = [
     fallback: 'https://github.com/ArasaniRohithReddy/app-releases/releases?q=shot2code&expanded=true',
     requiredGuides: ['README.md', 'INSTALL.md', 'USER-GUIDE.md', 'INPUT-TABS.md', 'FAQ.md', 'TROUBLESHOOTING.md', 'ARCHITECTURE.md',
       'DATA-HANDLING.md', 'RELEASING.md', 'CHANGELOG.md', 'SECURITY.md', 'CONTRIBUTING.md', 'THIRD-PARTY-NOTICES.md']
+  },
+  {
+    name: 'gurudrona',
+    prefix: 'gurudrona-v',
+    productPage: 'docs/gurudrona/index.html',
+    releasesPage: 'docs/gurudrona/releases/index.html',
+    snapshot: 'docs/gurudrona/releases/releases.json',
+    guides: 'products/gurudrona',
+    kinds: ['setup', 'checksums'],
+    recommendedKind: 'setup',
+    fallback: 'https://github.com/ArasaniRohithReddy/app-releases/releases?q=gurudrona&expanded=true',
+    requiredGuides: ['README.md', 'INSTALL.md', 'USER-GUIDE.md', 'FAQ.md', 'DATA-HANDLING.md', 'ARCHITECTURE.md',
+      'RELEASING.md', 'CHANGELOG.md', 'SECURITY.md', 'CONTRIBUTING.md', 'THIRD-PARTY-NOTICES.md']
   }
 ];
 
@@ -1394,7 +1407,7 @@ test('the hub portal and README present every product', () => {
   // The hub is not a single-product site any more, so its shared copy must not speak for one app.
   assert.doesNotMatch(portal, /Start with Threat Model Reviewer/);
   const jsonLd = JSON.parse(portal.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
-  assert.deepEqual(jsonLd.hasPart.map(part => part.name), ['Threat Model Reviewer', 'shot2code']);
+  assert.deepEqual(jsonLd.hasPart.map(part => part.name), ['Threat Model Reviewer', 'shot2code', 'GuruDrona']);
 });
 
 test('portal cards are real products with the same header structure and concise summaries', () => {

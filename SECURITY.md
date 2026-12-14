@@ -35,6 +35,7 @@ Choose the policy for the application you are using:
 | --- | --- | --- |
 | Threat Model Reviewer | [Product security](products/threat-model-reviewer/SECURITY.md) | [Threat model data and optional integrations](products/threat-model-reviewer/DATA-HANDLING.md) |
 | shot2code | [Security guides on the product page](https://arasanirohithreddy.github.io/app-releases/shot2code/#privacy) | [Privacy overview and detailed guide links](https://arasanirohithreddy.github.io/app-releases/shot2code/#privacy) |
+| gurudrona | [Security guides on the product page](https://arasanirohithreddy.github.io/app-releases/gurudrona/#privacy) | [Privacy overview and detailed guide links](https://arasanirohithreddy.github.io/app-releases/gurudrona/#privacy) |
 
 Local processing does not mean that every feature is offline. Review the selected
 product's provider, sharing and update settings before using private inputs.
@@ -55,6 +56,7 @@ numbers from different products must not be compared.
 | --- | --- | --- |
 | Threat Model Reviewer | [Threat Model Reviewer releases](https://arasanirohithreddy.github.io/app-releases/threat-model-reviewer/releases/) | [Supported versions](products/threat-model-reviewer/SECURITY.md#supported-versions) |
 | shot2code | [shot2code releases](https://arasanirohithreddy.github.io/app-releases/shot2code/releases/) | [Product security and update guides](https://arasanirohithreddy.github.io/app-releases/shot2code/#docs) |
+| gurudrona | [gurudrona releases](https://arasanirohithreddy.github.io/app-releases/gurudrona/releases/) | [Product security and update guides](https://arasanirohithreddy.github.io/app-releases/gurudrona/#docs) |
 
 ## Code signing
 
