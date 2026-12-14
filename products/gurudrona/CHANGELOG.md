@@ -1,5 +1,16 @@
 # Changelog — GuruDrona
 
+## [Unreleased]
+
+### Added
+
+- **Certifications plugin** (`gurudrona-certifications`) — exam tracks with
+  five-step lessons, a timed mock-exam room with per-domain scoring, daily
+  challenges, learning games (Sort It!, Match the Pairs, Who Am I?), term
+  of the day, and XP/levels/streaks/badges. Inspired by MSDEVBUILD Azure
+  (see the GuruDrona repository's REA teardown); all questions are original
+  practice material. Ships in the next GuruDrona edition.
+
 ## [0.1.0] - 2026-12-12
 
 First GuruDrona edition, built on upstream LearnHarness 0.8.0 (AGPL-3.0,

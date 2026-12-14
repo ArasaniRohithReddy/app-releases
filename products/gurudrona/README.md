@@ -21,7 +21,12 @@ GuruDrona is maintained by **Arasani Rohith Reddy**. It is a fork of
   or subscription;
 - **online coding** — run code in 46 languages in the
   [OnlineCompiler.io](https://onlinecompiler.io) sandbox, guest mode or
-  with your own free API key.
+  with your own free API key;
+- **certifications** — exam tracks (AZ-900 starter curriculum, AI-901
+  outline) with five-step lessons, a timed mock-exam room, daily
+  challenges, learning games and XP/levels/streaks — inspired by
+  MSDEVBUILD Azure's free certification learning, with original GuruDrona
+  practice material.
 
 ## What you need
 
