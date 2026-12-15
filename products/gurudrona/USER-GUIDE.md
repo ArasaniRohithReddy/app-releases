@@ -14,7 +14,9 @@
    - **GuruDrona · Floci labs** — hands-on cloud labs (needs a Floci
      emulator; see INSTALL.md).
    - **GuruDrona · Online coding** — run snippets in an online sandbox.
-   - **GuruDrona · Certifications** — exam tracks, mock exams and learning games.
+   - **GuruDrona · Certifications** — seven exam tracks, mock exams (four
+     item kinds), smart practice, flashcards, interview practice, study
+     plans, labelled simulators, a service reference and learning games.
 
 ## The learning loop
 

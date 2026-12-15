@@ -1,15 +1,23 @@
 # Changelog — GuruDrona
 
-## [Unreleased]
+## [0.1.1] - 2026-12-15
 
 ### Added
 
-- **Certifications plugin** (`gurudrona-certifications`) — exam tracks with
-  five-step lessons, a timed mock-exam room with per-domain scoring, daily
-  challenges, learning games (Sort It!, Match the Pairs, Who Am I?), term
-  of the day, and XP/levels/streaks/badges. Inspired by MSDEVBUILD Azure
-  (see the GuruDrona repository's REA teardown); all questions are original
-  practice material. Ships in the next GuruDrona edition.
+- **Certifications plugin** (`gurudrona-certifications`) — expanded to
+  full parity with the MSDEVBUILD Azure teardown (see the GuruDrona
+  repository's REA notes, including its GitHub-source appendix): seven
+  exam tracks (AZ-900 full outline with authored five-step lessons plus
+  agent-taught topics; AI-901, AZ-104, AI-200, AI-103, AI-500 and GH-300
+  outlines), a timed mock-exam room with per-domain scoring and
+  single/multi-response/build-a-list/dropdown items, smart practice,
+  flashcards, interview practice, a study-plan generator, a practice
+  certificate, labelled simulators (practice Cloud Shell, Architecture
+  Builder, What-If scenarios, portal tours, scene explorer), a searchable
+  service/comparison/glossary reference, daily challenges, learning games
+  (including the Lightning Round), and XP/levels/streaks/badges. All
+  questions and content are original practice material, not real exam
+  questions.
 
 ## [0.1.0] - 2026-12-12
 
